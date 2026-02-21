@@ -13,7 +13,7 @@
     ansible.builtin.systemd-service:
       name: httpd
       state: start
-      enable: trune
+      enable: true
 # deploy inside.html
   - name: deploy index.html file
     aansible.builtin.copy:
@@ -21,3 +21,4 @@
     content:
       <h1> wlcome to my httpd webside </h1>
       
+
